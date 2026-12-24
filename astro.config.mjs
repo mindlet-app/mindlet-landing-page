@@ -9,6 +9,8 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
+  // Astro 7 retire les espaces entre éléments par défaut ; on garde le rendu d'origine.
+  compressHTML: true,
   env: {
     schema: {
       MINDLET_API_URL: envField.string({
